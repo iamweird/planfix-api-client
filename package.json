@@ -1,5 +1,5 @@
 {
-  "name": "planfix-api-client",
+  "name": "@iamweird/planfix-api-client",
   "version": "1.5.3",
   "description": "Type-safe API client for Planfix CRM REST API, generated with orval + Zod",
   "type": "module",
@@ -11,19 +11,38 @@
       "types": "./dist/index.d.ts"
     }
   },
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "generate": "orval",
     "build": "tsc",
-    "prebuild": "npm run generate"
+    "prebuild": "npm run generate",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "planfix",
     "api",
     "client",
     "zod",
-    "typescript"
+    "typescript",
+    "openapi",
+    "rest"
   ],
+  "author": "iamweird",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamweird/planfix-api-client-js-zod.git"
+  },
+  "homepage": "https://github.com/iamweird/planfix-api-client-js-zod#readme",
+  "bugs": {
+    "url": "https://github.com/iamweird/planfix-api-client-js-zod/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "devDependencies": {
     "orval": "^8.3.0",
     "typescript": "^5.9.3"
