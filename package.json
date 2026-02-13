@@ -34,11 +34,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/iamweird/planfix-api-client-js-zod.git"
+    "url": "git+https://github.com/iamweird/planfix-api-client-zod.git"
   },
-  "homepage": "https://github.com/iamweird/planfix-api-client-js-zod#readme",
+  "homepage": "https://github.com/iamweird/planfix-api-client-zod#readme",
   "bugs": {
-    "url": "https://github.com/iamweird/planfix-api-client-js-zod/issues"
+    "url": "https://github.com/iamweird/planfix-api-client-zod/issues"
   },
   "publishConfig": {
     "access": "public"
