@@ -16,9 +16,10 @@
     "README.md"
   ],
   "scripts": {
+    "preprocess": "node scripts/preprocess-swagger.js",
     "generate": "orval",
     "build": "tsc",
-    "prebuild": "npm run generate",
+    "prebuild": "npm run preprocess && npm run generate",
     "prepublishOnly": "npm run build"
   },
   "keywords": [

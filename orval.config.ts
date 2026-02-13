@@ -3,7 +3,7 @@ import { defineConfig } from 'orval';
 export default defineConfig({
     planfix: {
         input: {
-            target: './swagger.json',
+            target: './swagger-preprocessed.json',
         },
         output: {
             target: './src/generated',
